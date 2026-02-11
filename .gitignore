@@ -1,0 +1,29 @@
+# Environment Variables
+.env
+
+# Virtual Environments
+venv/
+.venv/
+venv_*/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector Store (Local Database)
+vectorstore/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Sensitive Data
+data/*.pdf
+data/*.txt
+!data/.gitkeep
